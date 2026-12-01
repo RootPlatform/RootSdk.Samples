@@ -11,8 +11,7 @@
           "server/dist"
       ],
       "nodeModules": [
-          "node_modules",
-          "server/node_modules"
+          "node_modules"
       ]
     }
   }
