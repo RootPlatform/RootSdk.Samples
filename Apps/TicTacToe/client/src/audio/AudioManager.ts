@@ -48,8 +48,6 @@ class AudioManager {
         oscillator.stop(ctx.currentTime + duration);
       };
 
-      // A context can start suspended, and a suspended context produces no
-      // sound and no error. Its clock is also frozen, so schedule after resume.
       if (ctx.state === "suspended") {
         ctx.resume().then(emit).catch((e) => console.warn("Audio resume failed:", e));
         return;

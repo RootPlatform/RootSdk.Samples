@@ -26,6 +26,8 @@ import {
   SpectatorGameUpdateEvent,
 } from "@tictactoe/gen-shared";
 import { CellState, isGameOver } from "./core/GameLogic";
+import "@fontsource/space-grotesk/500.css";
+import "@fontsource/space-grotesk/700.css";
 import "./App.css";
 
 /** Delay before showing AI move for better UX */
