@@ -8,10 +8,10 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@rootsdk/server-bot": "^0.24.0"
+    "@rootsdk/server-bot": "^0.25.0"
   },
   "devDependencies": {
-    "@rootsdk/dev-tools": "^0.24.0",
+    "@rootsdk/dev-tools": "^0.25.0",
     "typescript": "^5.8.2"
   },
   "scripts": {
