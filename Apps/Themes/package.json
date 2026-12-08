@@ -8,11 +8,11 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@rootsdk/client-app": "^0.24.0",
-    "@rootsdk/server-app": "^0.24.0"
+    "@rootsdk/client-app": "^0.25.0",
+    "@rootsdk/server-app": "^0.25.0"
   },
   "devDependencies": {
-    "@rootsdk/dev-tools": "^0.24.0",
+    "@rootsdk/dev-tools": "^0.25.0",
     "typescript": "^5.8.2"
   },
   "scripts": {
